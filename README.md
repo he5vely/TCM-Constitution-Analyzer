@@ -37,19 +37,6 @@ An interactive web application helping users identify their Traditional Chinese 
 *   `services/geminiService.ts`: Integration with Google Gemini API. (AI 服务)
 *   `constants.ts`: Question data, translations, and configuration. (常量与数据)
 
-## ⚠️ SECURITY WARNING / 安全警告
-
-**IMPORTANT:** This application uses the Google Gemini API.
-**重要提示：** 本应用使用 Google Gemini API。
-
-*   **DO NOT commit your API Key to GitHub.**
-    *   **切勿将您的 API Key 提交到 GitHub。**
-*   **DO NOT hardcode your API Key in the source code.**
-    *   **切勿将 API Key 直接写死在代码中。**
-
-The application is configured to read the API Key from environment variables (`process.env.API_KEY`).
-应用已配置为从环境变量中读取 Key (`process.env.API_KEY`)。
-
 ## Deployment / 部署指南
 
 ### Local Development / 本地开发
