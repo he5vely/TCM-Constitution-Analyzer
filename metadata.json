@@ -1,0 +1,5 @@
+{
+  "name": "TCM Body Constitution Analyzer",
+  "description": "An interactive TCM (Traditional Chinese Medicine) constitution assessment tool. It identifies your body type (e.g., Yang Deficiency, Phlegm-Dampness) through a standard questionnaire, visualizes the results with a radar chart, and provides personalized AI-driven health advice using Gemini.",
+  "requestFramePermissions": []
+}
